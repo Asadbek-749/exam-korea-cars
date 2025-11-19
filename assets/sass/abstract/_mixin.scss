@@ -1,0 +1,24 @@
+@mixin btn($font-size: 18px) {
+  opacity: 1;
+  border-radius: 8px;
+  background: #fa002c;
+  padding: 16px 28px;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: $font-size;
+  line-height: 26px;
+  text-align: center;
+  color: #ffffff;
+  transition: all 0.5s ease;
+
+  &:hover {
+    transform: scale(1.02);
+    background-color: #8a051d;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
