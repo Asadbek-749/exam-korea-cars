@@ -733,4 +733,117 @@ header .header-wrapper main .main-bg img {
 .car-listings .card__action:active {
   transform: translateY(0);
   box-shadow: 0 4px 12px rgba(229, 57, 53, 0.3);
+}
+
+.cost-breakdown {
+  background: #0f1115;
+  color: #e8edf6;
+  font-family: "Segoe UI", sans-serif;
+  padding: 40px 20px;
+}
+.cost-breakdown .container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.cost-breakdown__header {
+  margin-bottom: 28px;
+}
+.cost-breakdown__header .cost-breakdown__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.cost-breakdown__header .cost-breakdown__subtitle {
+  font-size: 14px;
+  color: #b6c0d1;
+}
+.cost-breakdown__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 960px) {
+  .cost-breakdown__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .cost-breakdown__grid {
+    grid-template-columns: 1fr;
+  }
+}
+.cost-breakdown .cost-item {
+  background: #161a20;
+  border: 1px solid #2a313c;
+  border-radius: 12px;
+  padding: 18px;
+}
+.cost-breakdown .cost-item__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.cost-breakdown .cost-item__note {
+  font-size: 13px;
+  color: #b6c0d1;
+  margin-bottom: 12px;
+}
+.cost-breakdown .cost-item__list {
+  padding-left: 18px;
+  margin-bottom: 12px;
+}
+.cost-breakdown .cost-item__list li {
+  font-size: 13px;
+  color: #b6c0d1;
+  line-height: 1.5;
+}
+.cost-breakdown .cost-item__amount {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed #2a313c;
+}
+.cost-breakdown .cost-item__amount .amount__value {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 700;
+  color: #4da3ff;
+  background: rgba(77, 163, 255, 0.12);
+  border: 1px solid rgba(77, 163, 255, 0.35);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.cost-breakdown__summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 28px;
+}
+@media (max-width: 720px) {
+  .cost-breakdown__summary {
+    grid-template-columns: 1fr;
+  }
+}
+.cost-breakdown .summary-card {
+  background: #1b2028;
+  border: 1px solid #2a313c;
+  border-radius: 12px;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+}
+.cost-breakdown .summary-card__label {
+  font-size: 13px;
+  color: #b6c0d1;
+  margin-bottom: 6px;
+}
+.cost-breakdown .summary-card__value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+.cost-breakdown .summary-card--primary .summary-card__value {
+  color: #4cd97b;
+}
+.cost-breakdown .summary-card--secondary .summary-card__value {
+  color: #ffcf5a;
 }/*# sourceMappingURL=main.css.map */

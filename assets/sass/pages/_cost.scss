@@ -1,0 +1,130 @@
+@use "../abstract/varibels" as *;
+@use "../abstract/mixin" as *;
+
+.cost-breakdown {
+  background: #0f1115;
+  color: #e8edf6;
+  font-family: "Segoe UI", sans-serif;
+  padding: 40px 20px;
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  &__header {
+    margin-bottom: 28px;
+
+    .cost-breakdown__title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .cost-breakdown__subtitle {
+      font-size: 14px;
+      color: #b6c0d1;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+    @media (max-width: 960px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 640px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .cost-item {
+    background: #161a20;
+    border: 1px solid #2a313c;
+    border-radius: 12px;
+    padding: 18px;
+
+    &__title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    &__note {
+      font-size: 13px;
+      color: #b6c0d1;
+      margin-bottom: 12px;
+    }
+
+    &__list {
+      padding-left: 18px;
+      margin-bottom: 12px;
+
+      li {
+        font-size: 13px;
+        color: #b6c0d1;
+        line-height: 1.5;
+      }
+    }
+
+    &__amount {
+      margin-top: 8px;
+      padding-top: 10px;
+      border-top: 1px dashed #2a313c;
+
+      .amount__value {
+        display: inline-block;
+        font-size: 18px;
+        font-weight: 700;
+        color: #4da3ff;
+        background: rgba(77, 163, 255, 0.12);
+        border: 1px solid rgba(77, 163, 255, 0.35);
+        padding: 6px 10px;
+        border-radius: 8px;
+      }
+    }
+  }
+
+  &__summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 28px;
+
+    @media (max-width: 720px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .summary-card {
+    background: #1b2028;
+    border: 1px solid #2a313c;
+    border-radius: 12px;
+    padding: 18px;
+    position: relative;
+    overflow: hidden;
+
+    &__label {
+      font-size: 13px;
+      color: #b6c0d1;
+      margin-bottom: 6px;
+    }
+
+    &__value {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    &--primary .summary-card__value {
+      color: #4cd97b;
+    }
+
+    &--secondary .summary-card__value {
+      color: #ffcf5a;
+    }
+  }
+}
