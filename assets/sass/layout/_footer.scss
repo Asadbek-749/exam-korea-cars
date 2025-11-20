@@ -1,0 +1,133 @@
+@use "../abstract/varibels" as *;
+@use "../abstract/mixin" as *;
+
+.footer {
+  background-color: #eeeeee;
+  padding: 60px 20px;
+
+  .footer-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    align-items: start;
+
+    &__brand {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .footer__logo {
+        width: 100%;
+        max-width: 263px;
+        mix-blend-mode: darken;
+
+        img {
+          width: 100%;
+        }
+      }
+
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 22px;
+        color: #292929;
+      }
+    }
+
+    &__links {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+
+      li {
+        cursor: pointer;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 18px;
+        line-height: 26px;
+        color: $primary-color;
+      }
+    }
+
+    &__call {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+
+      button {
+        @include btn;
+      }
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .footer-wrapper {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+
+      &__brand {
+        .footer__logo {
+          max-width: 220px;
+        }
+
+        p {
+          font-size: 15px;
+          line-height: 21px;
+        }
+      }
+
+      &__links li {
+        font-size: 16px;
+        line-height: 24px;
+      }
+
+      &__call {
+        button {
+          font-size: 16px;
+          padding: 12px 18px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    .footer-wrapper {
+      grid-template-columns: 1fr;
+      gap: 30px;
+
+      &__brand {
+        align-items: center;
+        text-align: center;
+
+        .footer__logo {
+          max-width: 180px;
+        }
+
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+
+      &__links {
+        align-items: center;
+
+        li {
+          font-size: 15px;
+          line-height: 22px;
+        }
+      }
+
+      &__call {
+        align-items: center;
+
+        button {
+          width: 100%;
+          max-width: 280px;
+          font-size: 15px;
+          padding: 10px 16px;
+        }
+      }
+    }
+  }
+}

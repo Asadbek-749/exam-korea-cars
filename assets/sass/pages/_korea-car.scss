@@ -1,0 +1,150 @@
+@use "../abstract/varibels" as *;
+@use "../abstract/mixin" as *;
+
+.korea-benefits {
+  padding: 100px 0;
+  background-color: #ffffff;
+
+  .benefits-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+
+    h2 {
+      font-weight: 700;
+      font-size: 50px;
+      line-height: 69px;
+      color: $primary-color;
+    }
+
+    &__info {
+      display: flex;
+      gap: 90px;
+
+      .benefits-list,
+      .extra-benefits {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        background-color: #fff;
+
+        li {
+          display: flex;
+          align-items: center;
+          gap: 30px;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 26px;
+          padding-bottom: 30px;
+          border-bottom: 1px solid #c2c2c2;
+
+          &:hover {
+            color: red;
+            cursor: pointer;
+          }
+        }
+      }
+
+      .benefit-card {
+        flex: 1 1 300px;
+        background-color: #fff;
+        padding: 15px 13px;
+        border-radius: 36px;
+        box-shadow: 0px 2px 50px 0px #0000001f;
+
+        img {
+          max-width: 100%;
+          border-radius: 6px;
+          margin-bottom: 15px;
+        }
+
+        h3 {
+          font-weight: 700;
+          font-style: Bold;
+          font-size: 24px;
+          line-height: 34px;
+          margin-bottom: 14px;
+          color: $primary-color;
+        }
+
+        p {
+          font-weight: 400;
+          font-style: Regular;
+          font-size: 16px;
+          line-height: 22px;
+          color: #292929;
+          margin-bottom: 24px;
+        }
+
+        .card-nav {
+          display: flex;
+          gap: 12px;
+
+          button {
+            color: #686868;
+            background-color: white;
+            font-size: 22px;
+            border: none;
+            border: 1px solid #d3d3d3;
+            padding: 20px 22px;
+            border-radius: 50%;
+            cursor: pointer;
+
+            &:hover {
+              color: #fa002c;
+              border: 1px solid #fa002c;
+            }
+          }
+        }
+      }
+
+      @media (max-width: 1024px) {
+        flex-direction: column;
+        gap: 30px;
+
+        .benefits-list,
+        .extra-benefits,
+        .benefit-card {
+          width: 90%;
+        }
+      }
+
+      @media (max-width: 600px) {
+        gap: 30px;
+
+        .benefits-list li,
+        .extra-benefits li {
+          font-size: 16px;
+          gap: 20px;
+          padding-bottom: 20px;
+        }
+
+        .benefit-card {
+          padding: 12px;
+
+          h3 {
+            font-size: 20px;
+            line-height: 28px;
+          }
+
+          p {
+            font-size: 14px;
+            line-height: 20px;
+          }
+
+          .card-nav button {
+            font-size: 18px;
+            padding: 16px 18px;
+          }
+        }
+      }
+    }
+
+    @media (max-width: 600px) {
+      h2 {
+        font-size: 32px;
+        line-height: 42px;
+      }
+    }
+  }
+}

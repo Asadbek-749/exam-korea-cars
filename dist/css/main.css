@@ -736,26 +736,19 @@ header .header-wrapper main .main-bg img {
 }
 
 .cost-breakdown {
-  background: #0f1115;
-  color: #e8edf6;
-  font-family: "Segoe UI", sans-serif;
-  padding: 40px 20px;
-}
-.cost-breakdown .container {
-  max-width: 1000px;
-  margin: 0 auto;
+  background: #f4f6f8;
+  color: #000000;
+  padding: 100px 0;
 }
 .cost-breakdown__header {
   margin-bottom: 28px;
 }
 .cost-breakdown__header .cost-breakdown__title {
-  font-size: 28px;
+  width: 50%;
   font-weight: 700;
-  margin-bottom: 6px;
-}
-.cost-breakdown__header .cost-breakdown__subtitle {
-  font-size: 14px;
-  color: #b6c0d1;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 69px;
 }
 .cost-breakdown__grid {
   display: grid;
@@ -773,77 +766,511 @@ header .header-wrapper main .main-bg img {
   }
 }
 .cost-breakdown .cost-item {
-  background: #161a20;
-  border: 1px solid #2a313c;
-  border-radius: 12px;
-  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0px 10px 50px 0px rgba(0, 0, 0, 0.2);
+  border-radius: 36px;
+  padding: 48px 30px 36px 40px;
+}
+.cost-breakdown .cost-item:first-child {
+  background-image: radial-gradient(99.46% 139.68% at 15.4% 16.97%, #5e6b9a 0%, rgba(94, 107, 154, 0) 100%), url(../../../assets/images/img/kia-mohave.png);
+  background-repeat: no-repeat;
 }
 .cost-breakdown .cost-item__title {
-  font-size: 16px;
   font-weight: 600;
+  font-size: 30px;
+  line-height: 100%;
   margin-bottom: 8px;
 }
 .cost-breakdown .cost-item__note {
-  font-size: 13px;
-  color: #b6c0d1;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #666666;
   margin-bottom: 12px;
-}
-.cost-breakdown .cost-item__list {
-  padding-left: 18px;
-  margin-bottom: 12px;
-}
-.cost-breakdown .cost-item__list li {
-  font-size: 13px;
-  color: #b6c0d1;
-  line-height: 1.5;
-}
-.cost-breakdown .cost-item__amount {
-  margin-top: 8px;
-  padding-top: 10px;
-  border-top: 1px dashed #2a313c;
 }
 .cost-breakdown .cost-item__amount .amount__value {
   display: inline-block;
-  font-size: 18px;
-  font-weight: 700;
-  color: #4da3ff;
-  background: rgba(77, 163, 255, 0.12);
-  border: 1px solid rgba(77, 163, 255, 0.35);
-  padding: 6px 10px;
-  border-radius: 8px;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 100%;
+}
+.cost-breakdown .cost-item__amount .amount__value span {
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 36px;
+  line-height: 100%;
 }
 .cost-breakdown__summary {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
+  justify-items: end;
   gap: 24px;
   margin-top: 28px;
 }
 @media (max-width: 720px) {
   .cost-breakdown__summary {
     grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+  .cost-breakdown__summary .summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
 }
 .cost-breakdown .summary-card {
-  background: #1b2028;
-  border: 1px solid #2a313c;
-  border-radius: 12px;
+  display: flex;
+  gap: 70px;
   padding: 18px;
-  position: relative;
-  overflow: hidden;
 }
 .cost-breakdown .summary-card__label {
-  font-size: 13px;
-  color: #b6c0d1;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 100%;
   margin-bottom: 6px;
+  color: #000000;
 }
 .cost-breakdown .summary-card__value {
-  font-size: 22px;
-  font-weight: 800;
-  letter-spacing: 0.2px;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 100%;
+  text-align: right;
 }
 .cost-breakdown .summary-card--primary .summary-card__value {
-  color: #4cd97b;
+  color: #fa002c;
 }
 .cost-breakdown .summary-card--secondary .summary-card__value {
-  color: #ffcf5a;
+  color: #000000;
+}
+
+.korea-benefits {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+.korea-benefits .benefits-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+}
+.korea-benefits .benefits-wrapper h2 {
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 69px;
+  color: #000000;
+}
+.korea-benefits .benefits-wrapper__info {
+  display: flex;
+  gap: 90px;
+}
+.korea-benefits .benefits-wrapper__info .benefits-list,
+.korea-benefits .benefits-wrapper__info .extra-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: #fff;
+}
+.korea-benefits .benefits-wrapper__info .benefits-list li,
+.korea-benefits .benefits-wrapper__info .extra-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #c2c2c2;
+}
+.korea-benefits .benefits-wrapper__info .benefits-list li:hover,
+.korea-benefits .benefits-wrapper__info .extra-benefits li:hover {
+  color: red;
+  cursor: pointer;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card {
+  flex: 1 1 300px;
+  background-color: #fff;
+  padding: 15px 13px;
+  border-radius: 36px;
+  box-shadow: 0px 2px 50px 0px rgba(0, 0, 0, 0.1215686275);
+}
+.korea-benefits .benefits-wrapper__info .benefit-card img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 34px;
+  margin-bottom: 14px;
+  color: #000000;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card p {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 22px;
+  color: #292929;
+  margin-bottom: 24px;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card .card-nav {
+  display: flex;
+  gap: 12px;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card .card-nav button {
+  color: #686868;
+  background-color: white;
+  font-size: 22px;
+  border: none;
+  border: 1px solid #d3d3d3;
+  padding: 20px 22px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.korea-benefits .benefits-wrapper__info .benefit-card .card-nav button:hover {
+  color: #fa002c;
+  border: 1px solid #fa002c;
+}
+@media (max-width: 1024px) {
+  .korea-benefits .benefits-wrapper__info {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefits-list,
+  .korea-benefits .benefits-wrapper__info .extra-benefits,
+  .korea-benefits .benefits-wrapper__info .benefit-card {
+    width: 90%;
+  }
+}
+@media (max-width: 600px) {
+  .korea-benefits .benefits-wrapper__info {
+    gap: 30px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefits-list li,
+  .korea-benefits .benefits-wrapper__info .extra-benefits li {
+    font-size: 16px;
+    gap: 20px;
+    padding-bottom: 20px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefit-card {
+    padding: 12px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefit-card h3 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefit-card p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .korea-benefits .benefits-wrapper__info .benefit-card .card-nav button {
+    font-size: 18px;
+    padding: 16px 18px;
+  }
+}
+@media (max-width: 600px) {
+  .korea-benefits .benefits-wrapper h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+
+.encar {
+  padding: 100px 0;
+}
+.encar .encar-wrapper {
+  background: linear-gradient(28.32deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%), linear-gradient(88.32deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%), url(../../../assets/images/img/encar-bg.jpg) no-repeat center left;
+  border: 7px solid #e7e7e7;
+  border-radius: 36px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 65px;
+}
+.encar .encar-wrapper h2 {
+  width: 60%;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 69px;
+  color: #000000;
+  margin-bottom: 24px;
+}
+.encar .encar-wrapper h2 span {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 69px;
+  color: #fa002c;
+}
+.encar .encar-wrapper p {
+  width: 50%;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 22px;
+  color: #292929;
+  margin-bottom: 50px;
+}
+.encar .encar-wrapper button {
+  width: 25%;
+  opacity: 1;
+  border-radius: 8px;
+  background: #fa002c;
+  padding: 16px 28px;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: #ffffff;
+  transition: all 0.5s ease;
+}
+.encar .encar-wrapper button:hover {
+  transform: scale(1.02);
+  background-color: #8a051d;
+}
+.encar .encar-wrapper__car {
+  position: absolute;
+  width: 700px;
+  right: -30px;
+  bottom: -10px;
+}
+@media (max-width: 1024px) {
+  .encar .encar-wrapper {
+    padding: 40px;
+  }
+  .encar .encar-wrapper h2 {
+    width: 100%;
+    font-size: 40px;
+    line-height: 56px;
+  }
+  .encar .encar-wrapper h2 span {
+    font-size: 40px;
+    line-height: 56px;
+  }
+  .encar .encar-wrapper p {
+    width: 100%;
+    font-size: 15px;
+    line-height: 21px;
+  }
+  .encar .encar-wrapper button {
+    width: 40%;
+  }
+  .encar .encar-wrapper__car {
+    width: 500px;
+    right: 0;
+    bottom: -20px;
+  }
+}
+@media (max-width: 600px) {
+  .encar .encar-wrapper {
+    padding: 30px;
+  }
+  .encar .encar-wrapper h2 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+  .encar .encar-wrapper h2 span {
+    font-size: 28px;
+    line-height: 38px;
+  }
+  .encar .encar-wrapper p {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 30px;
+  }
+  .encar .encar-wrapper button {
+    width: 100%;
+    max-width: 280px;
+    align-self: center;
+  }
+  .encar .encar-wrapper__car {
+    display: none;
+  }
+}
+
+.location {
+  padding: 50px 0;
+}
+.location .location-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.location .location-wrapper__title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 69px;
+}
+.location .location-wrapper__adress {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+.location .location-wrapper__adress .adress1,
+.location .location-wrapper__adress .adress2 {
+  padding: 10px;
+  border-radius: 36px;
+  background: #ffffff;
+  border: 7px solid rgba(250, 0, 44, 0.2);
+}
+@media (max-width: 1024px) {
+  .location .location-wrapper__title {
+    font-size: 36px;
+    line-height: 48px;
+    text-align: center;
+  }
+  .location .location-wrapper__adress {
+    flex-direction: column;
+    align-items: center;
+  }
+  .location .location-wrapper__adress .adress1,
+  .location .location-wrapper__adress .adress2 {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+}
+@media (max-width: 600px) {
+  .location .location-wrapper__title {
+    font-size: 26px;
+    line-height: 34px;
+  }
+  .location .location-wrapper__adress {
+    gap: 15px;
+  }
+  .location .location-wrapper__adress .adress1,
+  .location .location-wrapper__adress .adress2 {
+    width: 100%;
+    max-width: 100%;
+    padding: 8px;
+    border-radius: 20px;
+  }
+}
+
+.footer {
+  background-color: #eeeeee;
+  padding: 60px 20px;
+}
+.footer .footer-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+.footer .footer-wrapper__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footer .footer-wrapper__brand .footer__logo {
+  width: 100%;
+  max-width: 263px;
+  mix-blend-mode: darken;
+}
+.footer .footer-wrapper__brand .footer__logo img {
+  width: 100%;
+}
+.footer .footer-wrapper__brand p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: #292929;
+}
+.footer .footer-wrapper__links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer .footer-wrapper__links li {
+  cursor: pointer;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 26px;
+  color: #000000;
+}
+.footer .footer-wrapper__call {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer .footer-wrapper__call button {
+  opacity: 1;
+  border-radius: 8px;
+  background: #fa002c;
+  padding: 16px 28px;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+  color: #ffffff;
+  transition: all 0.5s ease;
+}
+.footer .footer-wrapper__call button:hover {
+  transform: scale(1.02);
+  background-color: #8a051d;
+}
+@media (max-width: 1024px) {
+  .footer .footer-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .footer .footer-wrapper__brand .footer__logo {
+    max-width: 220px;
+  }
+  .footer .footer-wrapper__brand p {
+    font-size: 15px;
+    line-height: 21px;
+  }
+  .footer .footer-wrapper__links li {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .footer .footer-wrapper__call button {
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+}
+@media (max-width: 600px) {
+  .footer .footer-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .footer .footer-wrapper__brand {
+    align-items: center;
+    text-align: center;
+  }
+  .footer .footer-wrapper__brand .footer__logo {
+    max-width: 180px;
+  }
+  .footer .footer-wrapper__brand p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .footer .footer-wrapper__links {
+    align-items: center;
+  }
+  .footer .footer-wrapper__links li {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .footer .footer-wrapper__call {
+    align-items: center;
+  }
+  .footer .footer-wrapper__call button {
+    width: 100%;
+    max-width: 280px;
+    font-size: 15px;
+    padding: 10px 16px;
+  }
 }/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,125 @@
+@use "../abstract/varibels" as *;
+@use "../abstract/mixin" as *;
+
+.encar {
+  padding: 100px 0;
+
+  .encar-wrapper {
+    background: linear-gradient(
+        28.32deg,
+        #ffffff 0%,
+        rgba(255, 255, 255, 0) 100%
+      ),
+      linear-gradient(88.32deg, #ffffff 0%, rgba(255, 255, 255, 0) 100%),
+      url(../../../assets/images/img/encar-bg.jpg) no-repeat center left;
+    border: 7px solid #e7e7e7;
+    border-radius: 36px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 65px;
+
+    h2 {
+      width: 60%;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 50px;
+      line-height: 69px;
+      color: $primary-color;
+      margin-bottom: 24px;
+
+      span {
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 50px;
+        line-height: 69px;
+        color: #fa002c;
+      }
+    }
+
+    p {
+      width: 50%;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 22px;
+      color: #292929;
+      margin-bottom: 50px;
+    }
+
+    button {
+      width: 25%;
+      @include btn;
+    }
+
+    &__car {
+      position: absolute;
+      width: 700px;
+      right: -30px;
+      bottom: -10px;
+    }
+
+    @media (max-width: 1024px) {
+      padding: 40px;
+
+      h2 {
+        width: 100%;
+        font-size: 40px;
+        line-height: 56px;
+
+        span {
+          font-size: 40px;
+          line-height: 56px;
+        }
+      }
+
+      p {
+        width: 100%;
+        font-size: 15px;
+        line-height: 21px;
+      }
+
+      button {
+        width: 40%;
+      }
+
+      &__car {
+        width: 500px;
+        right: 0;
+        bottom: -20px;
+      }
+    }
+
+
+    @media (max-width: 600px) {
+      padding: 30px;
+
+      h2 {
+        font-size: 28px;
+        line-height: 38px;
+
+        span {
+          font-size: 28px;
+          line-height: 38px;
+        }
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 30px;
+      }
+
+      button {
+        width: 100%;
+        max-width: 280px;
+        align-self: center;
+      }
+
+      &__car {
+        display: none;
+      }
+    }
+  }
+}
